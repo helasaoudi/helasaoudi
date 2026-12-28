@@ -37,6 +37,10 @@ THEMES = {
 }
 LEVELS = ["NONE", "FIRST_QUARTILE", "SECOND_QUARTILE", "THIRD_QUARTILE", "FOURTH_QUARTILE"]
 
+# GitHub does not share these with the workflow. Counted by hand for the year to 2026-12-28.
+PRIVATE_COMMITS = 587
+PRIVATE_PULL_REQUESTS = 243
+
 
 def fetch(login, token):
     user, repos, after = None, [], None
@@ -86,8 +90,8 @@ def render(user, theme):
         out.append(f'<text x="{x}" y="{y}" font-family="{font}" font-size="{size}" fill="{fill}" {extra}>{escape(str(s))}</text>')
 
     stats = [
-        (cal["totalContributions"], "contributions"), (col["totalCommitContributions"], "commits"),
-        (col["totalPullRequestContributions"], "pull requests"), (longest, "day best streak"),
+        (cal["totalContributions"], "contributions"), (col["totalCommitContributions"] + PRIVATE_COMMITS, "commits"),
+        (col["totalPullRequestContributions"] + PRIVATE_PULL_REQUESTS, "pull requests"), (longest, "day best streak"),
         (current, "day streak now"), (sum(r["stargazerCount"] for r in repos), "stars earned"),
     ]
     for i, (n, label) in enumerate(stats):
