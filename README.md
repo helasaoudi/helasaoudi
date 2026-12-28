@@ -1,100 +1,54 @@
-# 🌌 Hi, I'm Hela Saoudi 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img src="./assets/header-light.svg" width="100%" alt="Hela Saoudi, AI engineer and full-stack developer in Tunisia">
+</picture>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=AI+Engineer+in+progress;Full+Stack+Developer;Tech+Enthusiast;Future+Innovator&center=true&width=500&height=50">
-</p>
+I build tools that make AI systems easier to understand, and the web and mobile apps around them. Right now I'm working on **LLM Inspector**, an open-source command-line tool that shows what a running language model is doing with your GPU.
 
----
+## LLM Inspector
 
-## 🧠 About Me
+**[The `htop` for LLM inference.](https://github.com/helasaoudi/llm-inspector)** Most monitors tell you a GPU is using 18 GB. This one tells you why, then estimates what quantization would save.
 
-💻 Full-Stack Developer passionate about building real-world solutions  
-🤖 Focused on Artificial Intelligence & Deep Learning  
-🌍 Based in Tunisia  
-🚀 Dream: Build impactful tech that changes lives  
+[![GitHub stars](https://img.shields.io/github/stars/helasaoudi/llm-inspector?style=flat-square&label=stars&color=d9822b)](https://github.com/helasaoudi/llm-inspector/stargazers)
+[![PyPI version](https://img.shields.io/pypi/v/llm-inspector?style=flat-square&label=pypi&color=2b7fa8)](https://pypi.org/project/llm-inspector/)
 
----
+```bash
+pip install llm-inspector
+llminspect ps
+```
 
-## ⚡ Tech Stack
+- Splits memory into weights, KV cache, workspace and activations
+- Works with vLLM, Ollama, Hugging Face Transformers and custom PyTorch
+- Labels every value as measured or projected, and shows where it came from
+- **New in 0.7:** multi-GPU inspection, with vLLM tensor-parallel workers grouped in one report
 
-### 👩‍💻 Languages
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+<a href="https://github.com/helasaoudi/llm-inspector">
+  <img src="https://raw.githubusercontent.com/helasaoudi/llm-inspector/main/docs/assets/llm-inspector-demo.gif" width="620" alt="LLM Inspector running in a terminal">
+</a>
 
-### 🌐 Frontend
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+## Other projects
 
-### ⚙️ Backend
-![Spring Boot](https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+- **[My Security](https://github.com/helasaoudi/My-security):** an interactive map of safety levels across Greater Tunis, with advice for each area. *PHP, JavaScript, Leaflet*
+- **[Music Genre Classification](https://github.com/helasaoudi/Music-Genre-Classification):** predicts a track's genre from its audio features, comparing bagging, random forest and XGBoost. *Python, scikit-learn*
+- **[Diamond Price Prediction](https://github.com/helasaoudi/Diamond_Price_Pridiction):** estimates diamond prices from carat, cut, color and clarity. *Python, scikit-learn, XGBoost*
+- **Machine Failure Prediction:** detects machine failures and shows them on a dashboard. *Python, Flask*
+- **Student Mobile App:** housing, jobs and student life in one place.
+- **Solar Innovation Project:** sustainable technology for rural areas.
 
-### 🤖 AI / Data
-![Machine Learning](https://img.shields.io/badge/MachineLearning-blue?style=for-the-badge)
-![Deep Learning](https://img.shields.io/badge/DeepLearning-red?style=for-the-badge)
-![Neural Networks](https://img.shields.io/badge/NeuralNetworks-purple?style=for-the-badge)
+## My year on GitHub
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg">
+  <img src="./assets/metrics-light.svg" width="100%" alt="Contributions, streaks, stars and languages for the past year">
+</picture>
 
-## 📊 GitHub Stats
+## What I work with
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=helasaoudi&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=helasaoudi&theme=tokyonight&hide_border=true" />
-</p>
+**AI and data:** Python, PyTorch, scikit-learn, XGBoost, vLLM, Ollama<br>
+**Backend:** Java, Spring Boot, FastAPI, Flask<br>
+**Frontend:** JavaScript, React, Angular<br>
+**Tooling:** GitHub Actions, pytest, Docker
 
----
+## Get in touch
 
-## 📈 Most Used Languages
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=helasaoudi&layout=compact&theme=tokyonight&langs_count=8&hide_border=true" />
-</p>
-
----
-
-## 🔥 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=helasaoudi&theme=tokyo-night" />
-</p>
-
----
-
-## 🧩 Activity Overview
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=helasaoudi&theme=tokyonight" />
-</p>
-
----
-
-## 🚀 Featured Projects
-
-### 🤖 Machine Failure Prediction
-AI model + Flask dashboard to detect machine failures  
-
-### 📱 Student Mobile App
-Platform for housing, jobs, and student life  
-
-### 🌞 Solar Innovation Project
-Sustainable tech for rural areas  
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin">
-  </a>
-  <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail">
-  </a>
-</p>
-
----
-
-## ✨ Fun Fact
-
-⚡ I believe AI + technology can reshape the future — and I'm building toward it.
+Questions about LLM Inspector are welcome in its [issues](https://github.com/helasaoudi/llm-inspector/issues). For anything else, email [helasaoudi024@gmail.com](mailto:helasaoudi024@gmail.com).
