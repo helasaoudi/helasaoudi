@@ -393,6 +393,7 @@
 <rect x="629.2" y="224.3" width="10" height="10" rx="2" fill="#efb678"/>
 <rect x="629.2" y="236.4" width="10" height="10" rx="2" fill="#ebeef1"/>
 <rect x="629.2" y="248.5" width="10" height="10" rx="2" fill="#ebeef1"/>
+<rect x="629.2" y="260.6" width="10" height="10" rx="2" fill="#ebeef1"/>
 <text x="0" y="311" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="15" fill="#1f2328" >Main language of my public repos</text>
 <rect x="0.0" y="324" width="124.0" height="20" rx="4" fill="#d9822b"/>
 <rect x="0" y="360" width="11" height="11" rx="2" fill="#d9822b"/>
